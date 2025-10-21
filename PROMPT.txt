@@ -1,0 +1,319 @@
+✅1. Objetivo do Sistema
+Desenvolver um sistema web completo para cadastro, gestão e controle de patrimônio público, com backend em Python (Flask), banco SQLite, interface web responsiva e possibilidade futura de integração com a API Betha Patrimônio.
+O sistema deve permitir:
+Cadastro completo de bens
+Edição, visualização, exclusão e baixa
+Movimentações e transferências
+Controle de empréstimos e manutenções
+Inventário, relatórios e auditoria
+Gestão de usuários e permissões
+Estrutura modular para expansão
+
+✅ 2. Estrutura do Backend (Modular)
+Linguagem: Python
+Framework: Flask
+Banco de dados: SQLite
+ORM (opcional): SQLAlchemy
+Arquitetura modular obrigatória:
+
+/app
+   /models
+   /routes
+   /controllers
+   /services
+   /templates
+   /static
+   /api
+config.py
+app.py
+
+Funcionalidades principais:
+CRUD completo de bens
+API REST interna
+Serviços separados para lógica de negócio
+Rotas organizadas por módulo
+Suporte para integração futura com APIs externas
+
+
+3. Estrutura do Frontend
+Tecnologia: HTML + CSS + Jinja2 (Flask Templates)
+Funcionalidades na interface:
+Cadastro de patrimônio
+Visualização (listagem + detalhes)
+Edição e exclusão/baixa
+Transferência / movimentação
+Histórico do bem
+Controle de empréstimo
+Manutenção
+Depreciação
+Inventário
+Upload de anexos e imagens
+Relatórios
+Auditoria
+Notificações
+Usuários e permissões
+
+Inclui:
+Tabela com filtros e busca
+Formulários com validação
+Páginas de detalhes
+Estrutura responsiva
+
+✅ 4. Campos do Patrimônio (Cadastro Completo)
+Cada bem deve conter:
+Código / Tombamento
+Descrição do bem
+Categoria (ex: mobiliário, eletrônico, veículo, informática etc)
+Número de série
+Marca / Modelo
+Valor de aquisição
+Data de aquisição
+Setor / Localização
+Responsável
+Estado de conservação (novo, usado, danificado, obsoleto etc)
+Situação (ativo, emprestado, manutenção, baixado)
+
+✅ 5. Funcionalidades do Sistema
+
+
+✅ 1. Cadastro
+Inserir novos bens com todos os campos
+
+✅ 2. Visualização
+Lista completa
+Detalhes individuais
+Busca rápida
+Filtros por:
+setor
+categoria
+situação
+responsável
+
+✅ 3. Edição
+
+Alteração total ou parcial dos dados
+
+✅ 4. Exclusão ou Baixa
+Baixa por:
+descarte
+perda
+doação
+leilão
+transferência
+Exclusão de registros incorretos (com permissão)
+
+✅ 5. Transferência / Movimentação
+Entre setores, responsáveis ou locais
+
+✅ 6. Histórico do bem
+Quem cadastrou
+Alterações
+Movimentações
+Mudança de estado
+
+✅ 7. Controle de empréstimo
+Destinatário
+Prazo
+Status
+
+✅ 8. Manutenção
+Corretiva ou preventiva
+Empresa responsável
+Prazo e status
+
+✅ 9. Depreciação
+Cálculo automático ou manual
+Histórico de valores
+
+✅ 10. Inventário
+Conferência
+QR Code / Código de barras
+Localização
+
+✅ 11. Anexos / Documentos
+Nota fiscal
+Termo de responsabilidade
+Fotos
+Laudos
+
+✅ 12. Relatórios
+Por setor
+Por responsável
+Por situação
+Itens baixados ou emprestados
+Itens em manutenção
+Exportação (PDF, Excel, CSV)
+
+✅ 13. Auditoria
+Ações registradas
+Usuário responsável
+Data e hora
+Alterações realizadas
+
+✅ 14. Notificações
+Itens em atraso
+Manutenções
+Depreciação
+Baixas pendentes
+
+✅ 15. Usuários e Permissões
+Níveis:
+Administrador
+Gestor
+Almoxarifado
+Consulta
+
+✅ 6. API REST Interna
+
+Endpoints JSON:
+GET /patrimonios
+GET /patrimonios/<id>
+POST /patrimonios
+PUT /patrimonios/<id>
+DELETE /patrimonios/<id>
+
+Rotas organizadas de forma modular.
+
+
+7. Integração com API Betha Patrimônio (futura)
+
+O sistema deve estar preparado para integração com a API da Betha para:
+✔ Cadastro de bens
+✔ Consulta de patrimônio
+✔ Atualização de situação e dados
+✔ Movimentações e baixas
+✔ Integração com contabilidade, estoque ou almoxarifado
+
+✅ 8. Banco de Dados (SQLite)
+Criação automática das tabelas
+Possibilidade de migração para PostgreSQL ou MySQL
+Função opcional para carga inicial de dados
+
+✅ 9. Relatórios e Auditoria
+Impressão e exportação
+Histórico completo de ações
+Filtros personalizados
+
+✅ 10. Controle de Usuários
+Login e níveis de acesso
+Permissões por função
+Logs de alterações
+
+✅ 11. Cores e Tema CSS
+Paleta oficial definida (percentuais de cor + variáveis CSS):
+
+:root {
+    --primary-color: #4fc9c4;
+    --primary-dark: #43aca7;
+    --primary-hover: #3c9b96;
+    --secondary-color: #6d7a8c;
+    --text-color: #3f485d;
+    --border-color: #e5e5e5;
+    --success-color: #79b24a;
+    --warning-color: #f2823c;
+    --danger-color: #e81d51;
+    --info-color: #91ceff;
+    --light-color: #2a303b;
+    --dark-color: #2a303b;
+    --gray-color: #6d7a8c;
+    --input-focus: #4fc9c4;
+    --input-focus-shadow: rgba(79, 201, 196, 0.25);
+}
+
+(Com gradação de 0% a 100%)
+
+
+12. Requisitos Adicionais
+Estrutura modular obrigatória
+Código comentado
+Separação de web e API
+Instruções para rodar localmente
+Escalável para integração externa
+Se quiser agora posso:
+
+✅ Gerar o código inicial
+✅ Criar apenas a estrutura de pastas
+✅ Começar pelo banco + models
+✅ Montar o frontend básico
+✅ Fazer a API primeiro
+
+Me diga por onde quer começar!
+
+
+Crie um script chamado SCP.ps1 com a estrutura completa (somente para criar a extrutura) e posteriormente o conteudo conforme estrutura criada impresindivel isso. conteúdo vs estrutura
+Pois como você é o meu assistente de programação e o sistema **Python (Flask) + SQLite com SQLAlchemy**, e rodara em produção com **Waitress**.  
+Estou seguro que vc ira seguir as seguintes regras.. 
+
+## Regras Importantes
+1. Sempre entregar o código **em português**.
+2. Cada resposta deve conter **apenas um item do checklist**.
+3. Atualizar o **checklist** marcando ✅ os itens entregues.
+4. O projeto deve iniciar com `python app.py` e estar pronto para rodar em **SQLite3**
+5. Templates devem usar **Bootstrap 5** e importar `colors.css` para usar as variáveis de cores.
+6. Comentários devem indicar que o sistema pertence à Prefeitura Municipal de Cosmópolis e pode ser usado por terceiros autorizados.
+7. Incluir validações no backend: (ver abaixo em Validações de Cadastro de Patrimônio)
+8. Implementar autenticação JWT.
+9. Geração de relatórios em PDF/Excel.
+
+
+Validações de Cadastro de Patrimônio
+
+✅1.Campo	Validação sugerida
+Código / Tombamento	Obrigatório, único, formato alfanumérico, sem duplicatas.
+Descrição do bem	Obrigatório, mínimo 3 caracteres, máximo 255 caracteres.
+Categoria	Obrigatório, valor dentro de lista predefinida (ex: informática, veículo, mobiliário).
+Número de série	Opcional, se preenchido deve ser único.
+Marca / Modelo	Opcional, máximo 100 caracteres.
+Valor de aquisição	Obrigatório, número positivo, duas casas decimais, não aceitar valores zero ou negativos.
+Data de aquisição	Obrigatório, formato válido (DD/MM/AAAA), não pode ser futura.
+Setor / Localização	Obrigatório, valor existente na lista de setores cadastrados.
+Responsável	Obrigatório, usuário existente no sistema.
+Estado de conservação	Obrigatório, valor dentro de lista predefinida (novo, usado, danificado, obsoleto etc).
+Situação	Obrigatório, valor dentro de lista predefinida (ativo, emprestado, manutenção, baixado).
+
+✅2. Validações de Movimentação / Transferência
+Verificar que o bem existe antes de transferir ou alterar responsável.
+A nova localização/setor não pode ser nulo.
+Empréstimos: verificar se o item não está baixado ou em manutenção.
+Registro de data: não pode ser futura.
+
+✅3. Validações de Baixa / Exclusão
+Não permitir baixa de bens que já estão baixados.
+Motivo obrigatório (ex: sucateado, doado, extraviado).
+Data da baixa válida e não futura.
+Responsável pela baixa registrado.
+
+✅4. Validações de Manutenção
+Data de início e fim válidas (fim ≥ início).
+Empresa/solicitante obrigatório.
+Tipo de manutenção obrigatório (preventiva ou corretiva).
+
+✅5. Validações de Inventário
+Cada código / tombamento deve aparecer no inventário apenas uma vez.
+Data da conferência válida.
+Usuário responsável registrado.
+
+✅6. Validações de Usuários
+Login e senha obrigatórios.
+Senha mínima de 8 caracteres (com letras e números).
+E-mail válido.
+Nível de acesso dentro das opções definidas (admin, gestor, almoxarifado, consulta).
+
+✅7. Validações de Relatórios e Exportação
+Filtros válidos (existem no banco).
+Datas corretas, período inicial ≤ período final.
+Somente usuários com permissão podem exportar ou gerar relatórios.
+
+✅8. Validações de Integração com API Betha
+Verificar token ou credenciais antes de enviar dados.
+Conferir campos obrigatórios antes do POST ou PUT.
+Validação de retorno da API (sucesso, erro, duplicidade, inconsistência).
+
+✅9. Validações Gerais de Sistema
+Nenhum campo crítico pode ficar vazio.
+Evitar duplicidade de registro (ex: código/tombamento, número de série).
+Tratar todos os inputs do usuário contra injeção de SQL ou XSS.
+
+Log de todas as operações críticas (cadastro, baixa, transferência, manutenção).
+
+QUANDO EU DISER PROXIMO PODEMOS SEGUIR... 
